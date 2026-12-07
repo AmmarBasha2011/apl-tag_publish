@@ -1,0 +1,20 @@
+{
+  "name": "tag_publish",
+  "package": "tag-publish",
+  "version": "1.0.0",
+  "title": "مكتبة tag_publish — مكتبة tag_publish للغة APL للغة APL",
+  "description": "مكتبة tag_publish للغة APL. كلمات عربية للغة APL تلف حزمة tag_publish.",
+  "entry": "tag_publish_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tag-publish"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tag_publish"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tag_publish"
+}
