@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة tag_publish للغة APL
 
 مكتبة tag_publish للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tag_publish`.
